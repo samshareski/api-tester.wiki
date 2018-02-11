@@ -1,6 +1,6 @@
 For the first part of the app we're building a very simple form. When the form is submitted the data needs to be transformed and displayed in another component.
 
----- MOCK UP GOES HERE -----
+![Simple Form Mock Up](https://github.com/samshareski/api-tester/raw/master/mock-ups/02-simple-form-cropped.png)
 
 ## Starter Code
 * Use [Create React App](https://github.com/facebook/create-react-app) to generate your starter
