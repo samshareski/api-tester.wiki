@@ -2,6 +2,11 @@ For the first part of the app we're building a very simple form. When the form i
 
 ![Simple Form Mock Up](https://github.com/samshareski/api-tester/raw/master/mock-ups/02-simple-form-cropped.png)
 
+## Requirements
+* Form with 2 inputs, a select drop down for HTTP method, and a text input for the URL.
+* When submitted display a string with the method and URL included like `You made a GET request to swapi.co/api`.
+* The display area should be a separate component than the form.
+
 ## Starter Code
 * Use [Create React App](https://github.com/facebook/create-react-app) to generate your starter
 * If you have trouble with Create React App check out the starter branch from [this repo](https://github.com/samshareski/api-tester/tree/01-starter-code)
