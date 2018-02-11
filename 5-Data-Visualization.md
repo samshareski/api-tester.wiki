@@ -13,4 +13,5 @@ For this last part we're going to visualize the success rate of all our requests
 ## Resources
 * [Chart.js](http://www.chartjs.org/docs/latest/)
 * [Component Lifecycle methods](https://reactjs.org/docs/react-component.html#the-component-lifecycle)
+* [Refs and the DOM](https://reactjs.org/docs/refs-and-the-dom.html)
 
