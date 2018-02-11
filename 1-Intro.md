@@ -1,7 +1,6 @@
 This is a quick introduction to JavaScript and React. The demo will be a simple counter implemented in both plain JavaScript and in React.
 
 ## Starter Code
-* [Intro Starter Code](https://github.com/samshareski/tech-days-intro/tree/01-starter-code)
 * [React Start CodePen](https://codepen.io/samshareski/pen/bLwLaK?editors=1010#0)
 
 ## Resources
