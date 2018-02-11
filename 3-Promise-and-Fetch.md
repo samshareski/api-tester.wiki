@@ -3,14 +3,16 @@ For this part we're going to look into how to do promises and fetch data from AP
 ![mock up](https://github.com/samshareski/api-tester/blob/master/mock-ups/03-fetch-data-cropped.png)
 
 ## Requirements
-* Modify makeApiRequest in api-tester.js to use await/async method
+* Modify makeApiRequest in api-tester.js to use await/async fetch method
 * Modify Display.js to display results following mock
-* Add textarea for POST/PUT input
+* Add textarea for POST/PUT request body field
+* Add validation on submit
 
 ## Starter code
 * Start from the [solution to the previous section](https://github.com/samshareski/api-tester/tree/02-simple-form)
 
 ## Resources
-* [Chart.js](http://www.chartjs.org/docs/latest/)
-* [Component Lifecycle methods](https://reactjs.org/docs/react-component.html#the-component-lifecycle)
-* [Refs and the DOM](https://reactjs.org/docs/refs-and-the-dom.html)
+* REGEX for http validation: URL_REGEX = /(http(s)?:\/\/.)?(www\.)?[-a-zA-Z0-9@:%._+~#=]{2,256}\.[a-z]{2,6}\b([-a-zA-Z0-9@:%_+.~#?&//=]*)/
+* [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+* [Async/Await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+* [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
