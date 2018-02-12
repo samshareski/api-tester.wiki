@@ -6,7 +6,7 @@ For this part we're going to look into how to do promises and fetch data from AP
 * Modify makeApiRequest in api-tester.js to use fetch method with promises
 * Modify Display.js to display results following mock
 * Add textarea for POST/PUT request body field
-* Add validation on submit
+* Bonus: Add validation on submit
 * Bonus: Use Async/await instead of promises
 
 ## Starter code
