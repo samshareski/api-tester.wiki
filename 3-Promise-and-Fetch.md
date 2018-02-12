@@ -2,6 +2,11 @@ For this part we're going to look into how to do promises and fetch data from AP
 
 ![mock up](https://github.com/samshareski/api-tester/blob/master/mock-ups/03-fetch-data-cropped.png)
 
+## Exercises
+* [Example](https://codepen.io/heroYT/pen/oEWpZe)
+* [Convert to Promise](https://codepen.io/heroYT/pen/zRwpwB)
+* [Answer](https://codepen.io/heroYT/pen/pawvoG)
+
 ## Requirements
 * Modify makeApiRequest in api-tester.js to use fetch method with promises
 * Modify Display.js to display results following mock
