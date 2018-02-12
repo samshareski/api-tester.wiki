@@ -3,10 +3,11 @@ For this part we're going to look into how to do promises and fetch data from AP
 ![mock up](https://github.com/samshareski/api-tester/blob/master/mock-ups/03-fetch-data-cropped.png)
 
 ## Requirements
-* Modify makeApiRequest in api-tester.js to use await/async fetch method
+* Modify makeApiRequest in api-tester.js to use fetch method with promises
 * Modify Display.js to display results following mock
 * Add textarea for POST/PUT request body field
 * Add validation on submit
+* Bonus: Use Async/await instead of promises
 
 ## Starter code
 * Start from the [solution to the previous section](https://github.com/samshareski/api-tester/tree/02-simple-form)
