@@ -5,7 +5,7 @@ This is a quick introduction to JavaScript and React. The demo will be a simple 
 * [React Starter CodePen](https://codepen.io/samshareski/pen/bLwLaK?editors=1010#0)
 
 ## Resources
-* [Introducing JSX](https://codepen.io/samshareski/pen/bLwLaK?editors=1010#0)
+* [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
 * [Components and Props](https://reactjs.org/docs/components-and-props.html)
 * [State and Lifecycle](https://reactjs.org/docs/state-and-lifecycle.html)
 * [Handling Events](https://reactjs.org/docs/handling-events.html)
