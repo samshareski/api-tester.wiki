@@ -27,3 +27,4 @@ For this part we're going to look into how to do promises and fetch data from AP
 ## Test APIs
 * [Github Gists](https://developer.github.com/v3/gists/)
 * [Lichess APIs](https://github.com/ornicar/lila)
+* [JSON placeholder](https://jsonplaceholder.typicode.com/)
