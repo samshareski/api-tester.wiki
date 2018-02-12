@@ -12,4 +12,6 @@ For this part we are going to display a history list of all requests we've made.
 ## Resources
 [Redux docs](https://redux.js.org/)
 
+[Simple redux example](http://blog.tylerbuchea.com/super-simple-react-redux-application-example/)
+
 [Redux example on Todo List](https://redux.js.org/docs/basics/ExampleTodoList.html)
