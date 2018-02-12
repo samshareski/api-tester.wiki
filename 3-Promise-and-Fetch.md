@@ -18,3 +18,7 @@ For this part we're going to look into how to do promises and fetch data from AP
 * [Async/Await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 * [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 * [JSON object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) for parsing strings into JSON and vice versa 
+
+## Test APIs
+* [Github Gists](https://developer.github.com/v3/gists/)
+* 
