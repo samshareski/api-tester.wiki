@@ -23,8 +23,10 @@ For this part we're going to look into how to do promises and fetch data from AP
 * [Async/Await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 * [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 * [JSON object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) for parsing strings into JSON and vice versa 
+* [Conditional Rendering in React](https://reactjs.org/docs/conditional-rendering.html)
 
 ## Test APIs
 * [Github Gists](https://developer.github.com/v3/gists/)
 * [Lichess APIs](https://github.com/ornicar/lila)
 * [JSON placeholder](https://jsonplaceholder.typicode.com/)
+* [Star Wars API](https://swapi.co/)
