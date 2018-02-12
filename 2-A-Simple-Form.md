@@ -9,6 +9,7 @@ For the first part of the app we're building a very simple form. When the form i
 
 ## Starter Code
 * Use [Create React App](https://github.com/facebook/create-react-app) to generate your starter
+* Copy [these styles](https://github.com/samshareski/api-tester/raw/master/src/index.css) into `index.css`
 * If you have trouble with Create React App check out the starter branch from [this repo](https://github.com/samshareski/api-tester/tree/01-starter-code)
 
 ## Resources
